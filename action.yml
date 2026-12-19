@@ -260,7 +260,7 @@ runs:
 
     - name: Create a new conflict issue
       if: steps.merge.outputs.conflict == 'true' && steps.find_issue.outputs.result == '0'
-      uses: peter-evans/create-issue-from-file@v6.0.0
+      uses: peter-evans/create-issue-from-file@v6.1.0
       with:
         title: ${{ steps.merge.outputs.issue_title }}
         content-filepath: /tmp/conflict_issue_message.md
